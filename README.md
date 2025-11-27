@@ -2,7 +2,7 @@
 
 This is my own Minecraft 1.7.10 modpack
 
-Main goal of that pack — is to contain as much Thaumcraft add-on's as possible, while having a few changes besides Thaumcraft-related
+Main goal of that pack — is to contain as much Thaumcraft add-on's as possible, while having as little changes besides Thaumcraft-related as possible
 
 ## Mod list
 Maybe do it later)
