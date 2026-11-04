@@ -1,0 +1,30 @@
+# Локальные файлы игры (папка инстанса)
+saves/
+logs/
+crash-reports/
+screenshots/
+backups/
+asm/
+journeymap/
+local/
+options.txt
+optionsof.txt
+optionsshaders.txt
+servers.dat
+usercache.json
+usernamecache.json
+hs_err_pid*.log
+*.log
+
+# Кэш NEI
+config/NEI/*.dat
+
+# Python
+__pycache__/
+*.pyc
+
+# ОС / редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
